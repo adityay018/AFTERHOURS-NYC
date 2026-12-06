@@ -20,3 +20,8 @@ Thumbs.db
 
 # Temporary files
 *.tmp
+
+# Local testing files
+/audit_runner.mjs
+/benchmark.mjs
+/package-lock.json
